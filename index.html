@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✨ محل الأناقة للملابس - أحدث الموديلات ✨</title>
+  <style>
+    /* الخطوط والألوان الأساسية */
+    body {
+      margin: 0;
+      font-family: 'Tajawal', sans-serif; /* استخدام خط عربي عصري (يمكن استبداله بخط آخر) */
+      background: #f5f9ff; /* أبيض مائل للزرقة الخفيفة */
+      color: #222;
+      direction: rtl; /* التأكد من الاتجاه اليمين لليسار */
+    }
+
+    /* الروابط */
+    a {
+      transition: color 0.3s ease;
+    }
+
+    /* الهيدر (العنوان الرئيسي) */
+    header {
+      background: #0d6efd; /* أزرق داكن */
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 70, 150, 0.2);
+    }
+    header h2 {
+      font-size: 32px;
+      margin-bottom: 5px;
+    }
+    header p {
+      font-size: 18px;
+    }
+
+    /* شريط التنقل */
+    nav {
+      background: white;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky; /* لجعل شريط التنقل ثابتًا عند التمرير */
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      text-decoration: none;
+      color: #0d6efd;
+      font-weight: bold;
+      font-size: 17px;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+    nav a:hover {
+      background: #e9f0ff; /* خلفية زرقاء فاتحة عند المرور */
+      color: #083b8a;
+    }
+
+    /* قسم الترحيب (Hero Section) */
+    .hero {
+      padding: 80px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #0d6efd 0%, #6ea8fe 100%); /* تدرج أزرق */
+      color: white;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    }
+    .hero h1 {
+      font-size: 44px;
+      margin-bottom: 15px;
+      border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+      display: inline-block;
+      padding-bottom: 10px;
+    }
+    .hero p {
+      font-size: 22px;
+    }
+
+    /* الأقسام العامة */
+    .section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .section h2 {
+      text-align: center;
+      color: #0d6efd;
+      font-size: 30px;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    .section h2::after {
+      content: '';
+      display: block;
+      width: 70px;
+      height: 3px;
+      background: #6ea8fe;
+      margin: 10px auto 0;
+    }
+
+    /* تصميم المنتجات */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover; /* للحفاظ على نسب الصورة */
+      border-radius: 12px;
+      margin-bottom: 15px;
+      border: 3px solid #f5f9ff;
+    }
+    .card h3 {
+      color: #0d6efd;
+      font-size: 20px;
+      margin-bottom: 5px;
+    }
+    .card p {
+      color: #555;
+    }
+    .card button {
+        background-color: #0d6efd;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        margin-top: 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+    }
+    .card button:hover {
+        background-color: #083b8a;
+    }
+
+    /* قسم التواصل */
+    .contact {
+      background: #0d6efd;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      margin-top: 30px;
+    }
+    .contact h2 {
+        color: white;
+    }
+    .contact p {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    .contact a {
+        color: #fff;
+        font-size: 24px;
+        font-weight: bold;
+        text-decoration: underline;
+    }
+
+    /* الفوتر (تذييل الصفحة) */
+    footer {
+      background: #083b8a; /* أزرق غامق جداً */
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 15px;
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h2>👕 محل الأناقة للملابس 👗</h2>
+  <p>أفضل تشكيلة ملابس رجالي – حريمي – أطفال بأسعار لا تُقاوم</p>
+</header>
+
+<nav>
+  <a href="#home">الرئيسية</a>
+  <a href="#products">المنتجات</a>
+  <a href="#about">من نحن</a>
+  <a href="#contact">تواصل معنا</a>
+</nav>
+
+<section class="hero" id="home">
+  <h1>أهلاً بك في محل الأناقة</h1>
+  <p>ملابس عصرية • أسعار مناسبة • جودة عالية</p>
+  <button style="background:white; color:#0d6efd; border:none; padding:12px 25px; border-radius:8px; font-size:18px; margin-top:20px; cursor:pointer; font-weight:bold;">اكتشف مجموعتنا الآن</button>
+</section>
+
+<section class="section" id="products">
+  <h2>🛍 منتجاتنا المميزة</h2>
+  <div class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x300/6ea8fe/ffffff?text=ملابس+رجالي" alt="ملابس رجالي">
+      <h3>ملابس رجالي</h3>
+      <p>أحدث الموديلات الكلاسيكية والكاجوال للرجل العصري.</p>
+      <button>شاهد المزيد</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x300/0d6efd/ffffff?text=ملابس+حريمي" alt="ملابس حريمي">
+      <h3>ملابس حريمي</h3>
+      <p>أزياء أنيقة وعصرية تناسب جميع المناسبات للسيدة الأنيقة.</p>
+      <button>شاهد المزيد</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x300/a0c4ff/ffffff?text=ملابس+أطفال" alt="ملابس أطفال">
+      <h3>ملابس أطفال</h3>
+      <p>تشكيلة واسعة ومريحة لأطفالك الصغار، بجودة عالية.</p>
+      <button>شاهد المزيد</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x300/0d4fba/ffffff?text=إكسسوارات" alt="إكسسوارات">
+      <h3>إكسسوارات</h3>
+      <p>أكمل أناقتك مع مجموعة مختارة من الإكسسوارات العصرية.</p>
+      <button>شاهد المزيد</button>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h2 style="color:#083b8a;">💙 من نحن</h2>
+  <p style="text-align:center; font-size:18px; line-height:1.8; color:#444;">
+    نحن في *محل الأناقة* نسعى لتقديم أفضل تجربة تسوق لملابس عائلتك. نؤمن بأن الأناقة لا يجب أن تكون باهظة الثمن. 
+    نختار بعناية فائقة كل قطعة لنضمن لك الجودة العالية والتصميم العصري الذي يناسب ذوقك الرفيع. هدفنا هو أن تكون راضياً تماماً.
+  </p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>📞 تواصل معنا</h2>
+  <p>نحن دائماً في خدمتك للإجابة على استفساراتك وطلباتك.</p>
+  <p>اتصل بنا الآن على:</p>
+  <a href="tel:01174638368">01174638368</a>
+  <p style="margin-top:15px; font-size:16px;">أو راسلنا عبر البريد الإلكتروني: info@alanaka.com</p>
+</section>
+
+<footer>
+  <p>&copy; 2025 محل الأناقة للملابس. جميع الحقوق محفوظة.</p>
+</footer>
+
+</body>
+</html>
